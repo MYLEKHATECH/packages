@@ -3,7 +3,7 @@
     {
       "identity" : "google-maps-ios-utils",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/kechankrisna/google-maps-ios-utils",
+      "location" : "https://github.com/MYLEKHATECH/google-maps-ios-utils",
       "state" : {
         "branch" : "main",
         "revision" : "04fc5072a1d55dacc6400086bc2fc98772c7e749"

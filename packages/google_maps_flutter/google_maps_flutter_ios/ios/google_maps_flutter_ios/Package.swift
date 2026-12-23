@@ -18,7 +18,7 @@ let package = Package(
         // Xcode's SPM integration did not wire up clang module search paths
         // for GoogleMapsUtilsObjC when it was only reachable as the second
         // target bundled into the upstream "GoogleMapsUtils" product.
-        .package(url: "https://github.com/kechankrisna/google-maps-ios-utils", branch: "main"),
+        .package(url: "https://github.com/MYLEKHATECH/google-maps-ios-utils", branch: "main"),
     ],
     targets: [
         .target(
